@@ -219,7 +219,7 @@ function App() {
                   </div>
                 </div>
 
-                <div className="mb-3">
+                <div className="mb-2">
                   <label className="text-white-50 small text-uppercase fw-bold mb-1">
                     Předpokládané body
                   </label>
@@ -236,28 +236,17 @@ function App() {
                       placeholder="Max"
                     />
                   </div>
+                  <div className="d-grid mt-3">
+                    <button type="button" className="btn btn-primary">Přidat předvídanou známku</button>
+                  </div>
                 </div>
 
-                <div className="mt-4 pt-3 border-top border-white border-opacity-25 text-center">
+                <div className="mt-3 pt-3 border-top border-white border-opacity-25 text-center">
                   <p className="mb-0 text-white-50 small">
                     Nový průměr by byl:
                   </p>
                   <div className="fs-1 fw-bold">-- %</div>
                 </div>
-              </div>
-            </div>
-
-            {/* Info Karta */}
-            <div className="card border-0 shadow-sm">
-              <div className="card-body">
-                <h6 className="fw-bold text-muted text-uppercase small mb-3">
-                  💡 Tip pro zlepšení
-                </h6>
-                <p className="text-secondary small mb-0">
-                  Pokud chceš dosáhnout na{" "}
-                  <strong className="text-dark">80%</strong> (zlepšení známky),
-                  musíš v příštím testu získat minimálně 90% bodů.
-                </p>
               </div>
             </div>
           </div>
